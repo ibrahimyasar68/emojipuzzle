@@ -44,5 +44,8 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
+# Gradle'ın kök proje çıktısı; Flutter 3.47'nin getirdiği AGP sürümüyle belirdi
+/android/build/
+
 # Lisansı belirsiz asset'ler depoya girmez; bkz. docs/assets-inbox/README.md
 docs/assets-inbox/*.png
